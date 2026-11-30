@@ -162,6 +162,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0883-projection-area-of-3d-shapes](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0883-projection-area-of-3d-shapes) |
 | [0977-squares-of-a-sorted-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1200-minimum-absolute-difference](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1200-minimum-absolute-difference) |
 | [1254-number-of-closed-islands](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -372,6 +373,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0853-car-fleet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0853-car-fleet) |
 | [0977-squares-of-a-sorted-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [1096-brace-expansion-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1096-brace-expansion-ii) |
+| [1200-minimum-absolute-difference](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1200-minimum-absolute-difference) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
