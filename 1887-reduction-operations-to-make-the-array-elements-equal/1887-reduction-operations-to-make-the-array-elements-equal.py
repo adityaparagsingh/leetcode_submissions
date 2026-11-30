@@ -1,6 +1,6 @@
 class Solution:
     def reductionOperations(self, nums: List[int]) -> int:
-        nums.sort(reverse=True)  # Sort the array in descending order
+        nums.sort(reverse=True)  
         operations = 0
         prev_unique = nums[0]
 
