@@ -128,6 +128,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0036-valid-sudoku](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0074-search-a-2d-matrix) |
 | [0084-largest-rectangle-in-histogram](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0084-largest-rectangle-in-histogram) |
@@ -363,6 +364,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | ------- |
 | [0015-3sum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0347-top-k-frequent-elements) |
@@ -932,4 +934,8 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3934-smallest-unique-subarray) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
