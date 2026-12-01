@@ -153,6 +153,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0485-max-consecutive-ones) |
+| [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [0636-exclusive-time-of-functions](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0636-exclusive-time-of-functions) |
 | [0645-set-mismatch](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0704-binary-search) |
@@ -564,6 +565,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0191-number-of-1-bits](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0347-top-k-frequent-elements) |
+| [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0912-sort-an-array) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -600,6 +602,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0981-time-based-key-value-store) |
@@ -796,6 +799,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Segment Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -895,6 +899,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -927,6 +932,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Ordered Set
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 ## Range Minimum/Maximum Query
 |  |
@@ -967,6 +973,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Merge Sort
 |  |
 | ------- |
+| [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0912-sort-an-array) |
 ## Radix Sort
 |  |
@@ -976,4 +983,8 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0147-insertion-sort-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0147-insertion-sort-list) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
