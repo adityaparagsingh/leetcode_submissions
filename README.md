@@ -440,6 +440,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0812-largest-triangle-area](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0836-rectangle-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0883-projection-area-of-3d-shapes) |
+| [1201-ugly-number-iii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -596,6 +597,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0875-koko-eating-bananas](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0875-koko-eating-bananas) |
 | [0981-time-based-key-value-store](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0981-time-based-key-value-store) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1201-ugly-number-iii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -691,6 +693,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 | [2413-smallest-even-multiple](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -759,6 +762,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1866-number-of-ways-to-rearrange-sticks-with-k-sticks-visible) |
@@ -902,10 +906,12 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0149-max-points-on-a-line) |
+| [1201-ugly-number-iii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0149-max-points-on-a-line) |
+| [1201-ugly-number-iii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 ## Ordered Set
 |  |
 | ------- |
@@ -938,4 +944,12 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0056-merge-intervals) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
