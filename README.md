@@ -132,6 +132,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0056-merge-intervals](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0118-pascals-triangle) |
@@ -583,6 +584,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0137-single-number-ii) |
@@ -844,6 +846,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0089-gray-code) |
 | [0301-remove-invalid-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1096-brace-expansion-ii) |
