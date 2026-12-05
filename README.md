@@ -214,6 +214,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [2942-find-words-containing-character](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2942-find-words-containing-character) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3046-split-the-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3046-split-the-array) |
@@ -638,6 +639,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3934-smallest-unique-subarray](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3934-smallest-unique-subarray) |
 ## Queue
@@ -843,6 +845,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3525-find-x-value-of-array-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3525-find-x-value-of-array-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -855,6 +858,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -896,6 +900,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Bracket Sequences
 |  |
@@ -939,6 +944,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0739-daily-temperatures](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0853-car-fleet) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Binary Indexed Tree
 |  |
@@ -947,6 +953,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2940-find-building-where-alice-and-bob-can-meet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Search Tree
 |  |
