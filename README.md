@@ -685,6 +685,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Tree
 |  |
 | ------- |
+| [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2236-root-equals-sum-of-children](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2236-root-equals-sum-of-children) |
@@ -694,6 +695,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Depth-First Search
 |  |
 | ------- |
+| [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1202-smallest-string-with-swaps](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1254-number-of-closed-islands) |
@@ -705,6 +707,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Binary Tree
 |  |
 | ------- |
+| [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2196-create-binary-tree-from-descriptions) |
 | [2236-root-equals-sum-of-children](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2236-root-equals-sum-of-children) |
@@ -1037,4 +1040,8 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## DP on Trees
+|  |
+| ------- |
+| [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 <!---LeetCode Topics End-->
