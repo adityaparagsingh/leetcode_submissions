@@ -202,6 +202,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [1929-concatenation-of-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -707,6 +708,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -804,6 +806,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Brainteaser
@@ -1066,4 +1069,16 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0307-range-sum-query-mutable) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
