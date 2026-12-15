@@ -468,6 +468,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | ------- |
 | [0009-palindrome-number](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0066-plus-one) |
+| [0069-sqrtx](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0069-sqrtx) |
 | [0089-gray-code](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0089-gray-code) |
 | [0149-max-points-on-a-line](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -645,6 +646,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0033-search-in-rotated-sorted-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -1107,4 +1109,8 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2097-valid-arrangement-of-pairs) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
