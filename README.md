@@ -477,6 +477,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0258-add-digits](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0263-ugly-number) |
 | [0326-power-of-three](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0326-power-of-three) |
+| [0367-valid-perfect-square](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0371-sum-of-two-integers) |
 | [0412-fizz-buzz](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -653,6 +654,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0278-first-bad-version](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0367-valid-perfect-square](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0367-valid-perfect-square) |
 | [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0704-binary-search) |
 | [0731-my-calendar-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0731-my-calendar-ii) |
