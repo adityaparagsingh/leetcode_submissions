@@ -137,6 +137,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0084-largest-rectangle-in-histogram](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0137-single-number-ii) |
@@ -447,6 +448,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0042-trapping-rain-water](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0042-trapping-rain-water) |
 | [0115-distinct-subsequences](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0118-pascals-triangle) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0233-number-of-digit-one](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0233-number-of-digit-one) |
 | [0509-fibonacci-number](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0678-valid-parenthesis-string) |
