@@ -160,6 +160,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0485-max-consecutive-ones](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [0636-exclusive-time-of-functions](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0636-exclusive-time-of-functions) |
+| [0643-maximum-average-subarray-i](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0704-binary-search) |
 | [0731-my-calendar-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0731-my-calendar-ii) |
@@ -860,6 +861,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0003-longest-substring-without-repeating-characters](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0424-longest-repeating-character-replacement) |
+| [0643-maximum-average-subarray-i](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0643-maximum-average-subarray-i) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
