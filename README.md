@@ -307,6 +307,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0389-find-the-difference](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0389-find-the-difference) |
 | [0424-longest-repeating-character-replacement](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0567-permutation-in-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0645-set-mismatch) |
 | [0981-time-based-key-value-store](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0981-time-based-key-value-store) |
 | [1096-brace-expansion-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1096-brace-expansion-ii) |
@@ -361,6 +362,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0412-fizz-buzz](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0481-magical-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0481-magical-string) |
+| [0567-permutation-in-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0709-to-lower-case) |
@@ -553,6 +555,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0349-intersection-of-two-arrays](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0481-magical-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0481-magical-string) |
+| [0567-permutation-in-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0680-valid-palindrome-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -865,6 +868,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0003-longest-substring-without-repeating-characters](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0219-contains-duplicate-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0643-maximum-average-subarray-i) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
