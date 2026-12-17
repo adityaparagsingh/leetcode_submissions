@@ -1,24 +1,12 @@
 class Solution:
     def characterReplacement(self, s: str, k: int) -> int:
-        n = len(s)
-        freq = [0] * 26
-
-        maxLen = 0
-        maxFreq = 0
-        left = 0
-        right = 0
-
-        while right < n:
-            ch = s[right]
-
-            freq[ord(ch) - ord('A')] += 1
-            maxFreq = max(maxFreq, freq[ord(ch) - ord('A')])
-
-            if (right - left + 1) - maxFreq > k:
-                freq[ord(s[left]) - ord('A')] -= 1
-                left += 1
-
-            maxLen = max(maxLen, right - left + 1)
-            right += 1
-
-        return maxLen
+        longest = 0
+        l = 0 
+        counts = [0] * 26
+        for r in range(len(s)):
+            counts[ord(s[r])-65] +=1 
+            while r-l+1 - max(counts) > k:
+                counts[ord(s[l])-65] -=1 
+                l+=1
+            longest = max(longest,(r-l+1))
+        return longest
