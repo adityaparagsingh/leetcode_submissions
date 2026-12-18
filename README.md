@@ -150,6 +150,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0215-kth-largest-element-in-an-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0238-product-of-array-except-self) |
+| [0239-sliding-window-maximum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0303-range-sum-query-immutable) |
 | [0307-range-sum-query-mutable](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0307-range-sum-query-mutable) |
@@ -694,6 +695,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0232-implement-queue-using-stacks) |
+| [0239-sliding-window-maximum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -878,6 +880,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0076-minimum-window-substring](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0219-contains-duplicate-ii) |
+| [0239-sliding-window-maximum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0643-maximum-average-subarray-i) |
@@ -918,6 +921,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0347-top-k-frequent-elements) |
 | [0912-sort-an-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0912-sort-an-array) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -1057,9 +1061,11 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0239-sliding-window-maximum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0239-sliding-window-maximum) |
 ## Monotonic Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0239-sliding-window-maximum) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Data Stream
 |  |
