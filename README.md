@@ -211,6 +211,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -972,6 +973,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [2104-sum-of-subarray-ranges](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Bracket Sequences
@@ -1017,6 +1019,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0739-daily-temperatures](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0853-car-fleet) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [2104-sum-of-subarray-ranges](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2104-sum-of-subarray-ranges) |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2940-find-building-where-alice-and-bob-can-meet) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Binary Indexed Tree
