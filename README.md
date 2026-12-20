@@ -716,6 +716,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0206-reverse-linked-list) |
 | [0233-number-of-digit-one](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0233-number-of-digit-one) |
 | [0326-power-of-three](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0509-fibonacci-number) |
@@ -1115,6 +1116,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | ------- |
 | [0141-linked-list-cycle](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0141-linked-list-cycle) |
 | [0147-insertion-sort-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0147-insertion-sort-list) |
+| [0206-reverse-linked-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0206-reverse-linked-list) |
 ## Treap
 |  |
 | ------- |
