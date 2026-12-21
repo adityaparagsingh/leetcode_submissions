@@ -575,6 +575,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0977-squares-of-a-sorted-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2396-strictly-palindromic-number](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2396-strictly-palindromic-number) |
@@ -1123,6 +1124,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0147-insertion-sort-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0147-insertion-sort-list) |
 | [0206-reverse-linked-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0876-middle-of-the-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Treap
 |  |
 | ------- |
