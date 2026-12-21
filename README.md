@@ -571,6 +571,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0481-magical-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0481-magical-string) |
 | [0567-permutation-in-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0567-permutation-in-string) |
 | [0680-valid-palindrome-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0680-valid-palindrome-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -1121,6 +1122,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0141-linked-list-cycle](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0141-linked-list-cycle) |
 | [0147-insertion-sort-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0147-insertion-sort-list) |
 | [0206-reverse-linked-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0876-middle-of-the-linked-list) |
 ## Treap
 |  |
 | ------- |
