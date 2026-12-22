@@ -640,6 +640,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0023-merge-k-sorted-lists](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
 | [0169-majority-element](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0191-number-of-1-bits) |
@@ -938,6 +939,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0347-top-k-frequent-elements) |
@@ -1119,6 +1121,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
 | [0493-reverse-pairs](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0493-reverse-pairs) |
 | [0912-sort-an-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0912-sort-an-array) |
 ## Radix Sort
@@ -1130,6 +1133,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0143-reorder-list) |
 | [0147-insertion-sort-list](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0147-insertion-sort-list) |
@@ -1184,4 +1188,8 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
