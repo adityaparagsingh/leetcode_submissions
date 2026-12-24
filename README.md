@@ -506,6 +506,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0233-number-of-digit-one](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0233-number-of-digit-one) |
 | [0258-add-digits](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0371-sum-of-two-integers) |
@@ -890,6 +891,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2396-strictly-palindromic-number) |
 ## Combinatorics
 |  |
