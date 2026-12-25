@@ -768,6 +768,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0100-same-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -781,6 +782,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0100-same-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
 | [0672-bulb-switcher-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1202-smallest-string-with-swaps](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1202-smallest-string-with-swaps) |
@@ -799,6 +801,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0100-same-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
+| [0572-subtree-of-another-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -844,6 +847,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0572-subtree-of-another-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
 | [0796-rotate-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0796-rotate-string) |
 | [2301-match-substring-after-replacement](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
@@ -1126,6 +1130,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Hash Function
 |  |
 | ------- |
+| [0572-subtree-of-another-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
 | [3934-smallest-unique-subarray](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3934-smallest-unique-subarray) |
 ## Quicksort
 |  |
