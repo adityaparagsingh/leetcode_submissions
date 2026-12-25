@@ -765,6 +765,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Tree
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -776,6 +777,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Depth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
@@ -792,6 +794,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Binary Tree
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -926,6 +929,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Breadth-First Search
 |  |
 | ------- |
+| [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0301-remove-invalid-parentheses) |
 | [0672-bulb-switcher-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
