@@ -514,6 +514,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [0812-largest-triangle-area](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0836-rectangle-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0883-projection-area-of-3d-shapes) |
@@ -667,6 +668,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0371-sum-of-two-integers](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0389-find-the-difference) |
 | [0645-set-mismatch](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -775,6 +777,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1202-smallest-string-with-swaps](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -925,6 +928,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | ------- |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
