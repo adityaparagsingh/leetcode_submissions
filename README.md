@@ -771,6 +771,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0100-same-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0572-subtree-of-another-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -785,6 +786,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0100-same-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0572-subtree-of-another-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
 | [0672-bulb-switcher-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
@@ -804,6 +806,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0100-same-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0572-subtree-of-another-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1080,6 +1083,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 ## Binary Search Tree
 |  |
 | ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -1222,4 +1226,12 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0023-merge-k-sorted-lists) |
+## Binary Lifting
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 <!---LeetCode Topics End-->
