@@ -370,6 +370,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0076-minimum-window-substring](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0125-valid-palindrome) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0387-first-unique-character-in-a-string) |
@@ -781,6 +782,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -799,6 +801,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
 | [0672-bulb-switcher-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
@@ -824,6 +827,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
 | [0687-longest-univalue-path](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0687-longest-univalue-path) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -964,6 +968,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0102-binary-tree-level-order-traversal](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0301-remove-invalid-parentheses) |
 | [0672-bulb-switcher-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1096-brace-expansion-ii) |
@@ -1058,6 +1063,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | ------- |
 | [0155-min-stack](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0232-implement-queue-using-stacks) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0303-range-sum-query-immutable](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0303-range-sum-query-immutable) |
 | [0307-range-sum-query-mutable](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0307-range-sum-query-mutable) |
 | [0731-my-calendar-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0731-my-calendar-ii) |
