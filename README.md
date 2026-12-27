@@ -769,6 +769,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0100-same-tree) |
+| [0102-binary-tree-level-order-traversal](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -804,6 +805,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0100-same-tree) |
+| [0102-binary-tree-level-order-traversal](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -944,6 +946,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0100-same-tree) |
+| [0102-binary-tree-level-order-traversal](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0226-invert-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0301-remove-invalid-parentheses) |
