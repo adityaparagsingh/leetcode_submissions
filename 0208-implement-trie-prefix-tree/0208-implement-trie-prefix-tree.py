@@ -1,75 +1,35 @@
-class TrieNode:
-    def __init__(self):
-        self.children = [None] * 26
-        self.isEnd = False
-
-
 class Trie:
 
     def __init__(self):
-        self.root = TrieNode()
+        self.trie = {}
 
-    def insert(self, word):
-        curr = self.root
+    def insert(self, word: str) -> None:
+        d = self.trie
 
-        for char in word:
-            index = ord(char) - ord('a')
+        for c in word:
+            if c not in d:
+                d[c] = {}
+            d = d[c]
+        d['.'] = '.'
 
-            if not curr.children[index]:
-                curr.children[index] = TrieNode()
-
-            curr = curr.children[index]
-
-        curr.isEnd = True
-
-    def search(self, word):
-        curr = self.root
-
-        for char in word:
-            index = ord(char) - ord('a')
-
-            if not curr.children[index]:
+    def search(self, word: str) -> bool:
+        d = self.trie
+        for c in word:
+            if c not in d:
                 return False
+            d = d[c]
+        return '.' in d
 
-            curr = curr.children[index]
-
-        return curr.isEnd
-
-    def startsWith(self, prefix):
-        curr = self.root
-
-        for char in prefix:
-            index = ord(char) - ord('a')
-
-            if not curr.children[index]:
+    def startsWith(self, prefix: str) -> bool:
+        d = self.trie
+        for c in prefix:
+            if c not in d:
                 return False
-
-            curr = curr.children[index]
-
+            d = d[c]
         return True
 
-    def delete(self, word):
-        def remove(node, depth):
-            if depth == len(word):
-                if not node.isEnd:
-                    return False
-
-                node.isEnd = False
-                return all(child is None for child in node.children)
-
-            index = ord(word[depth]) - ord('a')
-            child = node.children[index]
-
-            if not child:
-                return False
-
-            should_delete = remove(child, depth + 1)
-
-            if should_delete:
-                node.children[index] = None
-
-            return not node.isEnd and all(
-                child is None for child in node.children
-            )
-
-        remove(self.root, 0)
+# Your Trie object will be instantiated and called as such:
+# obj = Trie()
+# obj.insert(word)
+# param_2 = obj.search(word)
+# param_3 = obj.startsWith(prefix)
