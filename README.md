@@ -148,6 +148,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0212-word-search-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0219-contains-duplicate-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0238-product-of-array-except-self) |
@@ -377,6 +378,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0125-valid-palindrome](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0125-valid-palindrome) |
 | [0208-implement-trie-prefix-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0212-word-search-ii) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0344-reverse-string) |
@@ -698,6 +700,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0014-longest-common-prefix](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0212-word-search-ii) |
 ## Binary Search
 |  |
 | ------- |
@@ -907,6 +910,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | ------- |
 | [0036-valid-sudoku](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0074-search-a-2d-matrix) |
+| [0212-word-search-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0212-word-search-ii) |
 | [0835-image-overlap](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0835-image-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0883-projection-area-of-3d-shapes) |
 | [1254-number-of-closed-islands](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1254-number-of-closed-islands) |
@@ -1034,6 +1038,7 @@ This is more than just a collection of accepted solutions. It represents my **DS
 | [0022-generate-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0089-gray-code) |
+| [0212-word-search-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0212-word-search-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/adityaparagsingh/leetcode_submissions/tree/master/1096-brace-expansion-ii) |
 ## Stack
